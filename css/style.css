@@ -19,7 +19,6 @@ body {
 
 .tarjeta-actividad {
 
-
     gap: 1rem;
 
 }
@@ -56,7 +55,7 @@ button {
     cursor: pointer;
     transition: background-color 0.2s;
     margin-top: 20px;
-    width: 100%;
+
 }
 
 button:hover {
@@ -65,7 +64,25 @@ button:hover {
 
 ul {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     width: 100%;
     max-width: 400px;
+
+}
+
+.borrar {
+    background-color: red;
+    margin-left: 5px;
+}
+
+.borrar:hover {
+    background-color: #6c6c6c;
+}
+
+.completar {
+    background-color: green;
+}
+
+.completar:hover {
+    background-color: #6c6c6c;
 }
